@@ -130,10 +130,10 @@ GitHub stuurt het oude adres door, maar pas toch alles aan.
 
 Pas na een volledige test op `github.io`.
 
-- [ ] Domein verifiëren: organisatie → Settings → Pages → Add a domain → `scoutsvosselaar.be`. Zet het TXT-record dat GitHub vraagt bij de DNS-beheerder. Dit voorkomt dat iemand anders het domein op GitHub Pages claimt.
-- [ ] In `deployment.config.ts` de standaardwaarden ook aanpassen: `siteUrl` naar `https://scoutsvosselaar.be`, `basePath` naar `/` (voor lokaal en CI; de Deploy-workflow volgt de Pages-instellingen). Committen en pushen.
-- [ ] Repo → Settings → Pages → Custom domain: `scoutsvosselaar.be`. **Pas als de DNS al naar GitHub wijst**: anders stuurt GitHub elke bezoeker van `github.io` door naar de oude site. De volgende Deploy-run bouwt dan vanzelf voor het domein.
-- [ ] Bij de DNS-beheerder **enkel** de webrecords aanpassen:
+- [x] Domein verifiëren: organisatie → Settings → Pages → Add a domain → `scoutsvosselaar.be`. Zet het TXT-record dat GitHub vraagt bij de DNS-beheerder. Dit voorkomt dat iemand anders het domein op GitHub Pages claimt.
+- [x] In `deployment.config.ts` de standaardwaarden ook aanpassen: `siteUrl` naar `https://scoutsvosselaar.be`, `basePath` naar `/` (voor lokaal en CI; de Deploy-workflow volgt de Pages-instellingen). Committen en pushen.
+- [x] Repo → Settings → Pages → Custom domain: `scoutsvosselaar.be`. **Pas als de DNS al naar GitHub wijst**: anders stuurt GitHub elke bezoeker van `github.io` door naar de oude site. De volgende Deploy-run bouwt dan vanzelf voor het domein.
+- [x] Bij de DNS-beheerder **enkel** de webrecords aanpassen (DNS staat bij Scoutnet, my.scoutnet.be → DNS, als zonebestand; serial ophogen en wijzigingen gaan pas op het volgende hele uur door):
   - apex `scoutsvosselaar.be`: A-records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (en eventueel AAAA `2606:50c0:8000::153` tot `2606:50c0:8003::153`)
   - `www`: CNAME naar `scoutsvosselaar.github.io`
   - Controleer de actuele IP-adressen in de GitHub-documentatie ("Managing a custom domain for your GitHub Pages site").

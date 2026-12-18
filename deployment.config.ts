@@ -22,12 +22,12 @@ export const deployment = {
    * Public origin of the site, without trailing slash. Always https: the Pages
    * settings report http while "Enforce HTTPS" is off, but Pages serves both.
    */
-  siteUrl: (env('SITE_URL') ?? 'https://scoutsvosselaar.github.io').replace(/^http:\/\//i, 'https://').replace(/\/+$/, ''),
+  siteUrl: (env('SITE_URL') ?? 'https://scoutsvosselaar.be').replace(/^http:\/\//i, 'https://').replace(/\/+$/, ''),
   /**
-   * Path the site lives under. `/scoutsvosselaar` on `<user>.github.io`,
-   * `/` once the own domain is connected.
+   * Path the site lives under: `/` on the own domain. Only a build for
+   * `<organisatie>.github.io` needs `/scoutsvosselaar`.
    */
-  basePath: env('BASE_PATH') ?? '/scoutsvosselaar',
+  basePath: env('BASE_PATH') ?? '/',
   /**
    * URL of the `sveltia-cms-auth` Cloudflare Worker that handles the GitHub
    * login. Leave empty until the Worker exists: the CMS then only offers
