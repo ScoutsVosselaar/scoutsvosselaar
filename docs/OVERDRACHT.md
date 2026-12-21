@@ -45,8 +45,8 @@ Regelt het inloggen met GitHub in de CMS. Zonder de Worker kan de leiding niet i
 | | |
 |---|---|
 | Cloudflare-account | zie hierboven |
-| URL | `____` (staat ook als `cmsAuthUrl` in `deployment.config.ts`) |
-| Broncode | https://github.com/sveltia/sveltia-cms-auth, versie `____` |
+| URL | `https://sveltia-cms-auth.rough-rain-8925.workers.dev` (staat ook als `cmsAuthUrl` in `deployment.config.ts`) |
+| Broncode | https://github.com/sveltia/sveltia-cms-auth, `src/index.js` van main, met de hand geplakt in december 2026 (Hello World-worker) |
 | Variabelen | `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` (secret), `ALLOWED_DOMAINS` |
 | Waar staat het secret | Enkel in de Worker en in de wachtwoordkluis: `____` |
 
@@ -57,7 +57,7 @@ Regelt het inloggen met GitHub in de CMS. Zonder de Worker kan de leiding niet i
 | Waar | Organisatie `ScoutsVosselaar` → Settings → Developer settings → OAuth Apps |
 | Naam | `Scouts Vosselaar CMS` |
 | Homepage URL | `https://scoutsvosselaar.github.io/scoutsvosselaar/` (na het domein: `https://scoutsvosselaar.be/`) |
-| Callback URL | `https://____/callback` (de Worker-URL) |
+| Callback URL | `https://sveltia-cms-auth.rough-rain-8925.workers.dev/callback` |
 | Client ID | `____` (niet geheim) |
 | Client secret | In de Worker en in de wachtwoordkluis. Aangemaakt op `____`. |
 
@@ -68,7 +68,7 @@ Lekt het secret: maak in de OAuth App een nieuw secret aan, zet het in de Worker
 | | |
 |---|---|
 | Domein | `scoutsvosselaar.be` |
-| Registrar / DNS-beheerder | `____` |
+| Registrar / DNS-beheerder | Scoutnet (my.scoutnet.be → DNS, zonebestand; serial ophogen, wijzigingen op het volgende hele uur) |
 | Eigenaar van het domein (houder) | `____` |
 | Login DNS-beheer | `____` |
 | Vervaldatum / verlenging | `____` (automatisch verlengen: ja / nee) |

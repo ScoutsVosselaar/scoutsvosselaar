@@ -109,21 +109,21 @@ GitHub stuurt het oude adres door, maar pas toch alles aan.
 
 ### 5. OAuth App registreren
 
-- [ ] Organisatie → Settings → Developer settings → OAuth Apps → New OAuth App.
+- [x] Organisatie → Settings → Developer settings → OAuth Apps → New OAuth App.
   - Application name: `Scouts Vosselaar CMS`
   - Homepage URL: de site-URL
   - Authorization callback URL: `https://<worker-url>/callback` (de Worker-URL komt uit stap 6; vul eerst iets tijdelijks in en pas daarna aan)
-- [ ] Client ID noteren, een client secret aanmaken. **Het secret komt nooit in de repo**, enkel in de Worker (stap 6) en in de wachtwoordkluis van de scouts.
+- [x] Client ID noteren, een client secret aanmaken. **Het secret komt nooit in de repo**, enkel in de Worker (stap 6) en in de wachtwoordkluis van de scouts.
 
 ### 6. Worker deployen
 
-- [ ] In het Cloudflare-account van de scouts de Worker `sveltia-cms-auth` deployen. Volg de README van [sveltia/sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth) (knop "Deploy to Cloudflare" of `wrangler deploy`). Lees de README van de dan actuele versie; namen van variabelen kunnen wijzigen.
-- [ ] Bij de Worker de variabelen zetten (Settings → Variables and Secrets):
+- [x] In het Cloudflare-account van de scouts de Worker `sveltia-cms-auth` deployen. Volg de README van [sveltia/sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth) (knop "Deploy to Cloudflare" of `wrangler deploy`). Lees de README van de dan actuele versie; namen van variabelen kunnen wijzigen.
+- [x] Bij de Worker de variabelen zetten (Settings → Variables and Secrets):
   - `GITHUB_CLIENT_ID`: uit stap 5
   - `GITHUB_CLIENT_SECRET`: uit stap 5, als **Secret** (versleuteld)
   - `ALLOWED_DOMAINS`: de domeinen van de site, bv. `scoutsvosselaar.be, www.scoutsvosselaar.be, scoutsvosselaar.github.io`
-- [ ] De callback-URL van de OAuth App aanpassen naar `https://<worker-url>/callback`.
-- [ ] In `deployment.config.ts` `cmsAuthUrl` op `https://<worker-url>` zetten, committen en pushen.
+- [x] De callback-URL van de OAuth App aanpassen naar `https://<worker-url>/callback`.
+- [x] In `deployment.config.ts` `cmsAuthUrl` op `https://<worker-url>` zetten, committen en pushen.
 - [ ] Testen: `/admin/` openen, "Inloggen met GitHub", een bericht als concept opslaan en weer verwijderen.
 
 ### 7. Domein koppelen

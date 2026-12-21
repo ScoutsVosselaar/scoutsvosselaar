@@ -34,7 +34,7 @@ export const deployment = {
    * signing in with a personal access token and, on localhost, working with a
    * local repository.
    */
-  cmsAuthUrl: env('CMS_AUTH_URL') ?? '',
+  cmsAuthUrl: env('CMS_AUTH_URL') ?? 'https://sveltia-cms-auth.rough-rain-8925.workers.dev',
 } as const;
 
 /** The own domain. Only a site on this origin may be indexed by search engines. */
