@@ -1,6 +1,6 @@
 ---
 title: Geen scouts
-start: 2027-02-02T18:56
+start: 2027-02-07T18:56
 allDay: true
 forLeaders: false
 cancelled: false
