@@ -1,6 +1,6 @@
 ---
 title: Verkennerdag
-start: 2024-03-06T08:00
+start: 2027-03-06T08:00
 allDay: true
 forLeaders: false
 cancelled: false
