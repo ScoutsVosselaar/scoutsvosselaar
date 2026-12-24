@@ -1,7 +1,8 @@
 ---
 title: Jinweekend
 start: 2027-05-06T19:00
-allDay: true
+end: 2027-05-09T14:00
+allDay: false
 forLeaders: false
 cancelled: false
 sections:
