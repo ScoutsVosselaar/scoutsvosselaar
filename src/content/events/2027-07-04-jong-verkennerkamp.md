@@ -1,7 +1,7 @@
 ---
 title: Jong-verkennerkamp
 start: 2027-07-04T08:00
-allDay: false
+allDay: true
 forLeaders: false
 cancelled: false
 sections:
