@@ -1,7 +1,8 @@
 ---
 title: Kapoenenweekend
 start: 2027-03-05T18:00
-allDay: true
+end: 2027-03-07T14:00
+allDay: false
 forLeaders: false
 cancelled: false
 sections:
